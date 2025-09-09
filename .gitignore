@@ -1,0 +1,11 @@
+# Binaries
+bin/
+
+# OS/Editor junk
+.DS_Store
+.idea/
+.vscode/
+
+# Go
+coverage.out
+
